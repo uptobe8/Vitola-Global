@@ -1,0 +1,332 @@
+[
+  {
+    "id": "MKT-01",
+    "modulo": "Creación y gestión de campañas",
+    "titulo": "Panel general de campañas",
+    "referencias": "MKT-001/007 · AUT-MKT-008",
+    "archivos": [
+      "01_campanas/01_panel_general_de_campanas_PC.png",
+      "01_campanas/01_panel_general_de_campanas_Tablet.png",
+      "01_campanas/01_panel_general_de_campanas_Movil.png"
+    ]
+  },
+  {
+    "id": "MKT-02",
+    "modulo": "Creación y gestión de campañas",
+    "titulo": "Listado de campañas",
+    "referencias": "MKT-002/007",
+    "archivos": [
+      "01_campanas/02_listado_de_campanas_PC.png",
+      "01_campanas/02_listado_de_campanas_Tablet.png",
+      "01_campanas/02_listado_de_campanas_Movil.png"
+    ]
+  },
+  {
+    "id": "MKT-03",
+    "modulo": "Creación y gestión de campañas",
+    "titulo": "Ficha y rendimiento de campaña",
+    "referencias": "MKT-007/008",
+    "archivos": [
+      "01_campanas/03_ficha_y_rendimiento_de_campana_PC.png",
+      "01_campanas/03_ficha_y_rendimiento_de_campana_Tablet.png",
+      "01_campanas/03_ficha_y_rendimiento_de_campana_Movil.png"
+    ]
+  },
+  {
+    "id": "MKT-04",
+    "modulo": "Creación y gestión de campañas",
+    "titulo": "Creación de campañas por mercado e idioma",
+    "referencias": "MKT-002/003 · IA-046",
+    "archivos": [
+      "01_campanas/04_creacion_de_campanas_por_mercado_e_idioma_PC.png",
+      "01_campanas/04_creacion_de_campanas_por_mercado_e_idioma_Tablet.png",
+      "01_campanas/04_creacion_de_campanas_por_mercado_e_idioma_Movil.png"
+    ]
+  },
+  {
+    "id": "MKT-05",
+    "modulo": "Creación y gestión de campañas",
+    "titulo": "Grupos de anuncios y palabras clave",
+    "referencias": "MKT-003/004/009",
+    "archivos": [
+      "01_campanas/05_grupos_de_anuncios_y_palabras_clave_PC.png",
+      "01_campanas/05_grupos_de_anuncios_y_palabras_clave_Tablet.png",
+      "01_campanas/05_grupos_de_anuncios_y_palabras_clave_Movil.png"
+    ]
+  },
+  {
+    "id": "MKT-06",
+    "modulo": "Creación y gestión de campañas",
+    "titulo": "Publicación, autorizaciones y estados de Google Ads",
+    "referencias": "MKT-008 · IA-046 · E-22",
+    "archivos": [
+      "01_campanas/06_publicacion_autorizaciones_y_estados_de_google_ads_PC.png",
+      "01_campanas/06_publicacion_autorizaciones_y_estados_de_google_ads_Tablet.png",
+      "01_campanas/06_publicacion_autorizaciones_y_estados_de_google_ads_Movil.png"
+    ]
+  },
+  {
+    "id": "MKT-07",
+    "modulo": "Creación de landing pages",
+    "titulo": "Biblioteca de landings",
+    "referencias": "MKT-004/006",
+    "archivos": [
+      "02_landings/07_biblioteca_de_landings_PC.png",
+      "02_landings/07_biblioteca_de_landings_Tablet.png",
+      "02_landings/07_biblioteca_de_landings_Movil.png"
+    ]
+  },
+  {
+    "id": "MKT-08",
+    "modulo": "Creación de landing pages",
+    "titulo": "Ficha y rendimiento de landing",
+    "referencias": "MKT-004/007",
+    "archivos": [
+      "02_landings/08_ficha_y_rendimiento_de_landing_PC.png",
+      "02_landings/08_ficha_y_rendimiento_de_landing_Tablet.png",
+      "02_landings/08_ficha_y_rendimiento_de_landing_Movil.png"
+    ]
+  },
+  {
+    "id": "MKT-09",
+    "modulo": "Creación de landing pages",
+    "titulo": "Editor visual de contenidos",
+    "referencias": "MKT-004/009 · IA-046",
+    "archivos": [
+      "02_landings/09_editor_visual_de_contenidos_PC.png",
+      "02_landings/09_editor_visual_de_contenidos_Tablet.png",
+      "02_landings/09_editor_visual_de_contenidos_Movil.png"
+    ]
+  },
+  {
+    "id": "MKT-10",
+    "modulo": "Creación de landing pages",
+    "titulo": "Variantes y previsualización",
+    "referencias": "MKT-005/006 · OPT-005",
+    "archivos": [
+      "02_landings/10_variantes_y_previsualizacion_PC.png",
+      "02_landings/10_variantes_y_previsualizacion_Tablet.png",
+      "02_landings/10_variantes_y_previsualizacion_Movil.png"
+    ]
+  },
+  {
+    "id": "MKT-11",
+    "modulo": "Creación de landing pages",
+    "titulo": "Formularios, tracking y publicación",
+    "referencias": "MKT-004/005 · LEA-001/003 · IA-046",
+    "archivos": [
+      "02_landings/11_formularios_tracking_y_publicacion_PC.png",
+      "02_landings/11_formularios_tracking_y_publicacion_Tablet.png",
+      "02_landings/11_formularios_tracking_y_publicacion_Movil.png"
+    ]
+  },
+  {
+    "id": "MKT-12",
+    "modulo": "Optimización publicitaria",
+    "titulo": "Panel de optimización IA",
+    "referencias": "OPT-001/007",
+    "archivos": [
+      "03_optimizacion/12_panel_de_optimizacion_ia_PC.png",
+      "03_optimizacion/12_panel_de_optimizacion_ia_Tablet.png",
+      "03_optimizacion/12_panel_de_optimizacion_ia_Movil.png"
+    ]
+  },
+  {
+    "id": "MKT-13",
+    "modulo": "Optimización publicitaria",
+    "titulo": "Recomendaciones y oportunidades",
+    "referencias": "OPT-001/007",
+    "archivos": [
+      "03_optimizacion/13_recomendaciones_y_oportunidades_PC.png",
+      "03_optimizacion/13_recomendaciones_y_oportunidades_Tablet.png",
+      "03_optimizacion/13_recomendaciones_y_oportunidades_Movil.png"
+    ]
+  },
+  {
+    "id": "MKT-14",
+    "modulo": "Optimización publicitaria",
+    "titulo": "Análisis de audiencias y creatividades",
+    "referencias": "MKT-002 · OPT-007",
+    "archivos": [
+      "03_optimizacion/14_analisis_de_audiencias_y_creatividades_PC.png",
+      "03_optimizacion/14_analisis_de_audiencias_y_creatividades_Tablet.png",
+      "03_optimizacion/14_analisis_de_audiencias_y_creatividades_Movil.png"
+    ]
+  },
+  {
+    "id": "MKT-15",
+    "modulo": "Optimización publicitaria",
+    "titulo": "Propuestas de mejora y aprobación",
+    "referencias": "OPT-001/004/008 · IA-049",
+    "archivos": [
+      "03_optimizacion/15_propuestas_de_mejora_y_aprobacion_PC.png",
+      "03_optimizacion/15_propuestas_de_mejora_y_aprobacion_Tablet.png",
+      "03_optimizacion/15_propuestas_de_mejora_y_aprobacion_Movil.png"
+    ]
+  },
+  {
+    "id": "MKT-16",
+    "modulo": "Optimización publicitaria",
+    "titulo": "Historial de cambios y reversión",
+    "referencias": "OPT-006 · IA-046",
+    "archivos": [
+      "03_optimizacion/16_historial_de_cambios_y_reversion_PC.png",
+      "03_optimizacion/16_historial_de_cambios_y_reversion_Tablet.png",
+      "03_optimizacion/16_historial_de_cambios_y_reversion_Movil.png"
+    ]
+  },
+  {
+    "id": "MKT-17",
+    "modulo": "Pruebas A/B",
+    "titulo": "Panel de experimentos",
+    "referencias": "OPT-005/006 · IA-049",
+    "archivos": [
+      "04_experimentos/17_panel_de_experimentos_PC.png",
+      "04_experimentos/17_panel_de_experimentos_Tablet.png",
+      "04_experimentos/17_panel_de_experimentos_Movil.png"
+    ]
+  },
+  {
+    "id": "MKT-18",
+    "modulo": "Pruebas A/B",
+    "titulo": "Configuración de hipótesis y variantes",
+    "referencias": "IA-049 · E-24",
+    "archivos": [
+      "04_experimentos/18_configuracion_de_hipotesis_y_variantes_PC.png",
+      "04_experimentos/18_configuracion_de_hipotesis_y_variantes_Tablet.png",
+      "04_experimentos/18_configuracion_de_hipotesis_y_variantes_Movil.png"
+    ]
+  },
+  {
+    "id": "MKT-19",
+    "modulo": "Pruebas A/B",
+    "titulo": "Distribución de tráfico",
+    "referencias": "MKT-006 · AUT-OPT-005",
+    "archivos": [
+      "04_experimentos/19_distribucion_de_trafico_PC.png",
+      "04_experimentos/19_distribucion_de_trafico_Tablet.png",
+      "04_experimentos/19_distribucion_de_trafico_Movil.png"
+    ]
+  },
+  {
+    "id": "MKT-20",
+    "modulo": "Pruebas A/B",
+    "titulo": "Comparación de resultados",
+    "referencias": "OPT-006 · IA-049",
+    "archivos": [
+      "04_experimentos/20_comparacion_de_resultados_PC.png",
+      "04_experimentos/20_comparacion_de_resultados_Tablet.png",
+      "04_experimentos/20_comparacion_de_resultados_Movil.png"
+    ]
+  },
+  {
+    "id": "MKT-21",
+    "modulo": "Pruebas A/B",
+    "titulo": "Decisión, promoción y cierre",
+    "referencias": "OPT-004/006 · E-24",
+    "archivos": [
+      "04_experimentos/21_decision_promocion_y_cierre_PC.png",
+      "04_experimentos/21_decision_promocion_y_cierre_Tablet.png",
+      "04_experimentos/21_decision_promocion_y_cierre_Movil.png"
+    ]
+  },
+  {
+    "id": "MKT-22",
+    "modulo": "Análisis de conversiones",
+    "titulo": "Panel de conversiones",
+    "referencias": "ADS-001/007 · MKT-007",
+    "archivos": [
+      "05_conversiones/22_panel_de_conversiones_PC.png",
+      "05_conversiones/22_panel_de_conversiones_Tablet.png",
+      "05_conversiones/22_panel_de_conversiones_Movil.png"
+    ]
+  },
+  {
+    "id": "MKT-23",
+    "modulo": "Análisis de conversiones",
+    "titulo": "Embudo de adquisición",
+    "referencias": "AUT-MKT-005 · IA-045",
+    "archivos": [
+      "05_conversiones/23_embudo_de_adquisicion_PC.png",
+      "05_conversiones/23_embudo_de_adquisicion_Tablet.png",
+      "05_conversiones/23_embudo_de_adquisicion_Movil.png"
+    ]
+  },
+  {
+    "id": "MKT-24",
+    "modulo": "Análisis de conversiones",
+    "titulo": "Atribución por campaña, producto y mercado",
+    "referencias": "ADS-002/006 · IA-045",
+    "archivos": [
+      "05_conversiones/24_atribucion_por_campana_producto_y_mercado_PC.png",
+      "05_conversiones/24_atribucion_por_campana_producto_y_mercado_Tablet.png",
+      "05_conversiones/24_atribucion_por_campana_producto_y_mercado_Movil.png"
+    ]
+  },
+  {
+    "id": "MKT-25",
+    "modulo": "Análisis de conversiones",
+    "titulo": "Conciliación de ventas y cobros",
+    "referencias": "ADS-003/005 · E-22",
+    "archivos": [
+      "05_conversiones/25_conciliacion_de_ventas_y_cobros_PC.png",
+      "05_conversiones/25_conciliacion_de_ventas_y_cobros_Tablet.png",
+      "05_conversiones/25_conciliacion_de_ventas_y_cobros_Movil.png"
+    ]
+  },
+  {
+    "id": "MKT-26",
+    "modulo": "Análisis de conversiones",
+    "titulo": "Eventos, importaciones y ajustes",
+    "referencias": "ADS-002/007 · AUT-MKT-009",
+    "archivos": [
+      "05_conversiones/26_eventos_importaciones_y_ajustes_PC.png",
+      "05_conversiones/26_eventos_importaciones_y_ajustes_Tablet.png",
+      "05_conversiones/26_eventos_importaciones_y_ajustes_Movil.png"
+    ]
+  },
+  {
+    "id": "MKT-27",
+    "modulo": "Optimización de presupuestos",
+    "titulo": "Panel de inversión publicitaria",
+    "referencias": "MKT-001/007 · IA-046",
+    "archivos": [
+      "06_presupuestos/27_panel_de_inversion_publicitaria_PC.png",
+      "06_presupuestos/27_panel_de_inversion_publicitaria_Tablet.png",
+      "06_presupuestos/27_panel_de_inversion_publicitaria_Movil.png"
+    ]
+  },
+  {
+    "id": "MKT-28",
+    "modulo": "Optimización de presupuestos",
+    "titulo": "Presupuestos por campaña",
+    "referencias": "MKT-003 · IA-046",
+    "archivos": [
+      "06_presupuestos/28_presupuestos_por_campana_PC.png",
+      "06_presupuestos/28_presupuestos_por_campana_Tablet.png",
+      "06_presupuestos/28_presupuestos_por_campana_Movil.png"
+    ]
+  },
+  {
+    "id": "MKT-29",
+    "modulo": "Optimización de presupuestos",
+    "titulo": "Simulación de redistribución",
+    "referencias": "OPT-007 · IA-046",
+    "archivos": [
+      "06_presupuestos/29_simulacion_de_redistribucion_PC.png",
+      "06_presupuestos/29_simulacion_de_redistribucion_Tablet.png",
+      "06_presupuestos/29_simulacion_de_redistribucion_Movil.png"
+    ]
+  },
+  {
+    "id": "MKT-30",
+    "modulo": "Optimización de presupuestos",
+    "titulo": "Límites, alertas y autorizaciones",
+    "referencias": "MKT-008 · IA-046 · E-22",
+    "archivos": [
+      "06_presupuestos/30_limites_alertas_y_autorizaciones_PC.png",
+      "06_presupuestos/30_limites_alertas_y_autorizaciones_Tablet.png",
+      "06_presupuestos/30_limites_alertas_y_autorizaciones_Movil.png"
+    ]
+  }
+]

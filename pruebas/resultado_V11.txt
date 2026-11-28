@@ -1,0 +1,11 @@
+OK 161 vistas heredadas idénticas; 190 rutas; 5396 enlaces internos sin destino inexistente
+OK nuevas 29: 1440x960, JS=False
+OK nuevas 29: 1024x768, JS=False
+OK nuevas 29: 390x844, JS=False
+OK nuevas 29: 1440x960, JS=True
+OK nuevas 29: 1024x768, JS=True
+OK nuevas 29: 390x844, JS=True
+OK 174 pruebas de las nuevas vistas (módulo aislado, marcado y CSS originales)
+OK servidor local, 79 funciones y CSS
+OK 126 tablas, 46647 filas, restauración y migración exactas, registros operativos V10 conservados
+OK: Excel, 126 hojas de datos + inventario; 46.647 filas de datos coinciden exactamente con SQLite.

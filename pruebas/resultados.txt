@@ -1,0 +1,50 @@
+AUDITORÍA V6
+
+OK: 76 tablas, 27.603 registros. Restauración completa desde SQL y migración V5→V6 contrastadas fila a fila.
+OK: 17 comprobaciones de coherencia sin discrepancias.
+OK: 23 consultas de Administración contrastadas con tablas origen.
+OK: prueba de cambio de cobro sobre copia temporal: 41.646,79 € → 41.770,24 €.
+
+OK: Excel, 76 hojas de datos + inventario; 27.603 filas de datos coinciden exactamente con SQLite.
+OK: 76/76 tablas restauradas exactamente desde SQL, 76/76 contrastadas con V5; 0 registros operativos perdidos.
+OK: clientes y personas de origen; 0
+OK: pedido, oferta, cliente y producto; 0
+OK: factura y cobros confirmados; 0
+OK: moneda de cobros y facturas; 0
+OK: reembolsos no superiores al pago; 0
+OK: pujas dentro del límite; 0
+OK: campaña y landing; 0
+OK: experimentos: conversiones no superiores a visitas; 0
+OK: cada persona con ficha administrativa; 0
+OK: cada documento con versión; 0
+OK: contenido documental no aceptado bloqueado; 0
+OK: tamaño de contenido de muestra; 0
+OK: detalle de citas; 0
+OK: detalle de correos; 0
+OK: correos salientes preparados no enviados; 0
+OK: correos sin asignar pendientes; 0
+OK: liquidación corresponde al partner del pedido; 0
+OK: 23/23 conjuntos de datos de Administración coinciden en número de registros con su tabla de origen.
+OK: 29 vistas con HTML inicial de servidor; 54 indicadores de Home y departamentos.
+RESULTADO: {"tablas": 76, "registros": 27603, "hallazgos": {}, "datasets": 23}
+
+HTML cargado 1672×940 · sin JS
+OK: 1672×940 · sin JS: 29/29 vistas con contenido de base de datos, navegación y paginación.
+HTML cargado 1024×768 · sin JS
+OK: 1024×768 · sin JS: 29/29 vistas con contenido de base de datos, navegación y paginación.
+HTML cargado 390×844 · sin JS
+OK: 390×844 · sin JS: 29/29 vistas con contenido de base de datos, navegación y paginación.
+HTML cargado 1672×940 · JS
+OK: 1672×940 · JS: 29/29 vistas con contenido de base de datos, navegación y paginación.
+HTML cargado 1024×768 · JS
+OK: 1024×768 · JS: 29/29 vistas con contenido de base de datos, navegación y paginación.
+HTML cargado 390×844 · JS
+OK: 390×844 · JS: 29/29 vistas con contenido de base de datos, navegación y paginación.
+OK: 174 comprobaciones de vistas.
+HTTP real: GET /, catálogo y resumen correctos.
+LÍMITE: Chromium bloquea localhost directo. HTTP verificado separadamente.
+
+OK: 1672 × 940, 10 entradas y 10 retornos, sin errores ni desbordamiento horizontal.
+OK: 1024 × 768, 10 entradas y 10 retornos, sin errores ni desbordamiento horizontal.
+OK: 390 × 844, 10 entradas y 10 retornos, sin errores ni desbordamiento horizontal.
+OK: API catálogo y resumen (GET).

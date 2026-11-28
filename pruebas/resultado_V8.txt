@@ -1,0 +1,22 @@
+JIVITOLA SUITE V8 — AUDITORÍA DE CONSULTA
+
+ALCANCE: Legal (30 vistas), Administración (29), Colaboradores (32). Total: 91 vistas.
+BASE: 94 tablas, 32.000 registros ficticios, 8 tablas nuevas y 3.919 filas adicionales frente a V7 (incluida versión). SQLite integrity_check: ok; foreign_key_check: sin filas. Migración V7→V8 y restauración desde SQL: comprobadas tabla por tabla. Registros de V7 conservados, salvo actualización de la clave de versión. Excel: 94 hojas de datos + Inventario; 32.000 filas verificadas contra SQLite.
+CLASIFICACIÓN: 723 estudios. 250 coincidencias y 473 casos pendientes de revisión entre tipo histórico y tipo derivado del producto contratado; no se han modificado los estudios anteriores. Los nuevos registros de revisión, consultas, evidencias, resoluciones, informes y fuentes son sintéticos. No se han verificado normas reales ni emitido dictámenes, evaluaciones, devoluciones, créditos o comunicaciones.
+NAVEGACIÓN: 546 comprobaciones de apertura, contenido y ausencia de desbordamiento en Chromium, 1440×900, 1024×850 y 390×844, con y sin JavaScript. Servidor y catálogo comprobados mediante HTTP por separado. No se ha comprobado Safari en iPhone físico ni la vista previa de ChatGPT. Las tablas nuevas de Legal son muestras de consulta (hasta siete filas por tabla); el conjunto completo está en SQLite y Excel. Los controles de búsqueda, filtrado y paginación de las nuevas tablas son de diseño, no operativos. No se acredita identidad exacta píxel a píxel de los mockups. No hay escrituras, agentes IA, OCR, correo, pagos, validación jurídica ni integraciones externas habilitados. PostgreSQL de producción pendiente.
+
+RESULTADOS REALES DE EJECUCIÓN
+OK 94 tablas, 32000 filas, restauración y migración exactas, registros operativos V7 conservados
+OK 1440×900, JS=False: 30 legal + 32 colaboradores + 29 administración
+OK 1024×850, JS=False: 30 legal + 32 colaboradores + 29 administración
+OK 390×844, JS=False: 30 legal + 32 colaboradores + 29 administración
+OK 1440×900, JS=True: 30 legal + 32 colaboradores + 29 administración
+OK 1024×850, JS=True: 30 legal + 32 colaboradores + 29 administración
+OK 390×844, JS=True: 30 legal + 32 colaboradores + 29 administración
+OK 546 comprobaciones
+OK HTTP servidor local y catálogo; navegador probado con HTML independiente
+
+Tablas listas
+OK
+
+Excel: verificación íntegra fila a fila superada.

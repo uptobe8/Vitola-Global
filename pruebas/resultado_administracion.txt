@@ -1,0 +1,15 @@
+HTML cargado 1672×940 · sin JS
+OK: 1672×940 · sin JS: 29/29 vistas con contenido de base de datos, navegación y paginación.
+HTML cargado 1024×768 · sin JS
+OK: 1024×768 · sin JS: 29/29 vistas con contenido de base de datos, navegación y paginación.
+HTML cargado 390×844 · sin JS
+OK: 390×844 · sin JS: 29/29 vistas con contenido de base de datos, navegación y paginación.
+HTML cargado 1672×940 · JS
+OK: 1672×940 · JS: 29/29 vistas con contenido de base de datos, navegación y paginación.
+HTML cargado 1024×768 · JS
+OK: 1024×768 · JS: 29/29 vistas con contenido de base de datos, navegación y paginación.
+HTML cargado 390×844 · JS
+OK: 390×844 · JS: 29/29 vistas con contenido de base de datos, navegación y paginación.
+OK: 174 comprobaciones de vistas.
+HTTP real: GET /, catálogo y resumen correctos.
+LÍMITE: Chromium bloquea localhost directo. HTTP verificado separadamente.

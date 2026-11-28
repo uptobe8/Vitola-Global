@@ -1,0 +1,4 @@
+OK: 76 tablas, 27.603 registros. Restauración completa desde SQL y migración V5→V6 contrastadas fila a fila.
+OK: 17 comprobaciones de coherencia sin discrepancias.
+OK: 23 consultas de Administración contrastadas con tablas origen.
+OK: prueba de cambio de cobro sobre copia temporal: 41.646,79 € → 41.770,24 €.

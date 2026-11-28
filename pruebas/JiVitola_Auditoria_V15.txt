@@ -1,0 +1,82 @@
+JIVITOLA SUITE V15 — AUDITORÍA DE ENTREGA
+Gestión y control de oficinas · demostración local
+
+30 vistas nuevas; 312 vistas acumuladas; 152 tablas; 48.879 registros ficticios. 489 registros nuevos en 8 tablas. Registros anteriores conservados, salvo el ajuste de versión. Migración y restauración contrastadas tabla por tabla. Integridad SQLite correcta, cero infracciones de claves externas.
+Los archivos Python y CSS de las 30 nuevas vistas son idénticos a las fuentes incluidas en el ZIP de las maquetas aprobadas; los 30 títulos coinciden con su inventario. Los desplegables nativos permiten consultar los registros adicionales que permanecían ocultos en las capturas estáticas. No se certifica identidad píxel a píxel. Las 282 vistas anteriores y las homes anteriores (excepto seis enlaces de Oficinas) conservan exactamente su HTML; CSS, JavaScript e imágenes anteriores conservados byte por byte.
+Excel acumulativo: 152 hojas de datos más Inventario. Contraste completo con SQLite. 8.150 enlaces internos con destino existente.
+Pruebas Chromium: 1.872 comprobaciones acumulativas por módulos aislados (312 vistas x 3 resoluciones x 2 modos JavaScript); 180 comprobaciones adicionales de navegación de Oficinas, con apertura de desplegables y navegación desde y hacia su Home. También se comprueban las seis entradas de Oficinas desde la Home del HTML completo en PC, el servidor HTTP local, CSS y catálogo de 79 funcionalidades. No constituyen pruebas integrales de producción ni pruebas en dispositivos físicos o Safari. Las operaciones de escritura y las conexiones externas permanecen inactivas. Los datos son ficticios; no introducir información personal real. No se activa supervisión, audio, sanciones, contratación, pagos ni automatizaciones reales. Los importes y atribuciones de oficina corresponden a escenarios de demostración, no márgenes contables realizados.
+No se han utilizado conectores externos en esta integración local. Siguiente: aprobación V15 y diseño de Informática y desarrollo V16.
+
+RESULTADOS EJECUTADOS
+OK 282 vistas anteriores y todas las homes anteriores salvo enlaces Oficinas idénticas; recursos CSS/JS/imágenes originales intactos; 8150 enlaces sin destino roto; 30 rutas nuevas.
+OK navegación Oficinas: 30 vistas; 1440px; JS=False
+OK navegación Oficinas: 30 vistas; 1024px; JS=False
+OK navegación Oficinas: 30 vistas; 390px; JS=False
+OK navegación Oficinas: 30 vistas; 1440px; JS=True
+OK navegación Oficinas: 30 vistas; 1024px; JS=True
+OK navegación Oficinas: 30 vistas; 390px; JS=True
+OK 180 pruebas de navegación nuevas con enlaces reales y desplegables; módulos aislados.
+OK servidor local, catálogo 79 funciones, CSS Oficinas y las seis entradas Oficinas desde la Home del HTML completo en Chromium PC.
+OK administracion: 29 rutas, 1440 px, JS=False
+OK administracion: 29 rutas, 1024 px, JS=False
+OK administracion: 29 rutas, 390 px, JS=False
+OK administracion: 29 rutas, 1440 px, JS=True
+OK administracion: 29 rutas, 1024 px, JS=True
+OK administracion: 29 rutas, 390 px, JS=True
+OK colaboradores: 32 rutas, 1440 px, JS=False
+OK colaboradores: 32 rutas, 1024 px, JS=False
+OK colaboradores: 32 rutas, 390 px, JS=False
+OK colaboradores: 32 rutas, 1440 px, JS=True
+OK colaboradores: 32 rutas, 1024 px, JS=True
+OK colaboradores: 32 rutas, 390 px, JS=True
+OK legal: 30 rutas, 1440 px, JS=False
+OK legal: 30 rutas, 1024 px, JS=False
+OK legal: 30 rutas, 390 px, JS=False
+OK legal: 30 rutas, 1440 px, JS=True
+OK legal: 30 rutas, 1024 px, JS=True
+OK legal: 30 rutas, 390 px, JS=True
+OK finanzas: 34 rutas, 1440 px, JS=False
+OK finanzas: 34 rutas, 1024 px, JS=False
+OK finanzas: 34 rutas, 390 px, JS=False
+OK finanzas: 34 rutas, 1440 px, JS=True
+OK finanzas: 34 rutas, 1024 px, JS=True
+OK finanzas: 34 rutas, 390 px, JS=True
+OK comercial: 36 rutas, 1440 px, JS=False
+OK comercial: 36 rutas, 1024 px, JS=False
+OK comercial: 36 rutas, 390 px, JS=False
+OK comercial: 36 rutas, 1440 px, JS=True
+OK comercial: 36 rutas, 1024 px, JS=True
+OK comercial: 36 rutas, 390 px, JS=True
+OK atencion: 29 rutas, 1440 px, JS=False
+OK atencion: 29 rutas, 1024 px, JS=False
+OK atencion: 29 rutas, 390 px, JS=False
+OK atencion: 29 rutas, 1440 px, JS=True
+OK atencion: 29 rutas, 1024 px, JS=True
+OK atencion: 29 rutas, 390 px, JS=True
+OK marketing: 30 rutas, 1440 px, JS=False
+OK marketing: 30 rutas, 1024 px, JS=False
+OK marketing: 30 rutas, 390 px, JS=False
+OK marketing: 30 rutas, 1440 px, JS=True
+OK marketing: 30 rutas, 1024 px, JS=True
+OK marketing: 30 rutas, 390 px, JS=True
+OK direccion: 28 rutas, 1440 px, JS=False
+OK direccion: 28 rutas, 1024 px, JS=False
+OK direccion: 28 rutas, 390 px, JS=False
+OK direccion: 28 rutas, 1440 px, JS=True
+OK direccion: 28 rutas, 1024 px, JS=True
+OK direccion: 28 rutas, 390 px, JS=True
+OK rrhh: 34 rutas, 1440 px, JS=False
+OK rrhh: 34 rutas, 1024 px, JS=False
+OK rrhh: 34 rutas, 390 px, JS=False
+OK rrhh: 34 rutas, 1440 px, JS=True
+OK rrhh: 34 rutas, 1024 px, JS=True
+OK rrhh: 34 rutas, 390 px, JS=True
+OK oficinas: 30 rutas, 1440 px, JS=False
+OK oficinas: 30 rutas, 1024 px, JS=False
+OK oficinas: 30 rutas, 390 px, JS=False
+OK oficinas: 30 rutas, 1440 px, JS=True
+OK oficinas: 30 rutas, 1024 px, JS=True
+OK oficinas: 30 rutas, 390 px, JS=True
+OK 1872 comprobaciones acumuladas: 312 vistas × 3 resoluciones × 2 modos JS. Módulos aislados con HTML, CSS y scripts originales; pruebas de presencia, contenido, hash y desbordamiento.
+OK 152 tablas, 48.879 registros, 489 nuevos. Restauración y migración exactas; sin relaciones rotas.
+OK: Excel, 152 hojas de datos + inventario; 48.879 filas de datos coinciden exactamente con SQLite.

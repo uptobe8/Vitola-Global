@@ -1,0 +1,18 @@
+JIVITOLA SUITE V9 — AUDITORÍA DE CONSULTA
+
+ALCANCE: Finanzas y facturación (34 vistas), Legal (30), Colaboradores (32) y Administración (29). Total: 125 vistas. 105 tablas, 35.459 registros sintéticos. 11 tablas nuevas y 3.459 registros adicionales (incluida versión). Registros anteriores conservados salvo actualización de la clave de versión. Restauración y migración verificadas tabla por tabla. Excel: 105 hojas de datos más Inventario, contrastadas fila a fila con SQLite.
+FINANZAS: las 723 conciliaciones están pendientes; los 723 intentos son registros históricos de demostración sin confirmación externa. 723 revisiones fiscales, 24 revisiones de reembolsos, 11 revisiones de disputas, 72 controles de moneda de gastos, 190 revisiones de liquidaciones, 242 controles económicos de estudios, 747 movimientos sintéticos, un control de procedencia de divisa y dos proveedores TPV deshabilitados. No se asignan monedas faltantes ni tipos históricos inventados. Rentabilidad y saldos que dependen de costes sin moneda se marcan pendientes en las vistas afectadas; no se han alterado los importes de origen.
+NAVEGACIÓN: 750 comprobaciones de apertura, contenido y ausencia de desbordamiento en Chromium en 1440×900, 1024×850 y 390×844, con y sin JavaScript. HTTP local y catálogo probados por separado. No se ha comprobado Safari en iPhone físico ni la vista previa de ChatGPT. Finanzas incluye tablas de consulta y desplegables nativos para consultar registros adicionales; algunas fichas muestran ejemplos, no selección dinámica de todos los registros. Las tablas previas conservan su alcance. No se acredita igualdad exacta píxel a píxel. No hay escrituras, agentes IA, cobros, emisión fiscal, transferencias, devoluciones ni integraciones externas activadas. PostgreSQL productivo pendiente.
+
+RESULTADOS REALES DE EJECUCIÓN
+OK 105 tablas, 35459 filas, restauración y migración exactas, registros operativos V8 conservados
+OK 1440×900, JS=False: 34 finanzas + 30 legal + 32 colaboradores + 29 administración
+OK 1024×850, JS=False: 34 finanzas + 30 legal + 32 colaboradores + 29 administración
+OK 390×844, JS=False: 34 finanzas + 30 legal + 32 colaboradores + 29 administración
+OK 1440×900, JS=True: 34 finanzas + 30 legal + 32 colaboradores + 29 administración
+OK 1024×850, JS=True: 34 finanzas + 30 legal + 32 colaboradores + 29 administración
+OK 390×844, JS=True: 34 finanzas + 30 legal + 32 colaboradores + 29 administración
+OK 750 comprobaciones
+OK HTTP servidor local y catálogo; navegador probado con HTML independiente
+
+Excel: verificación íntegra fila a fila superada.

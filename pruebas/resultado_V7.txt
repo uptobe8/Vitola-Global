@@ -1,0 +1,10 @@
+OK 86 tablas, 28081 filas, restauración y migración exactas, registros operativos V6 conservados
+OK 1440×900, JS=False: 32 colaboradores + 29 administración
+OK 1024×850, JS=False: 32 colaboradores + 29 administración
+OK 390×844, JS=False: 32 colaboradores + 29 administración
+OK 1440×900, JS=True: 32 colaboradores + 29 administración
+OK 1024×850, JS=True: 32 colaboradores + 29 administración
+OK 390×844, JS=True: 32 colaboradores + 29 administración
+OK 366 comprobaciones
+OK HTTP servidor local y catálogo; navegador probado con HTML independiente
+OK Excel: 86 hojas de datos más inventario; 28.081 filas comprobadas exactamente contra SQLite.

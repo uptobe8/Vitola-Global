@@ -1,0 +1,343 @@
+[
+  {
+    "vista": 0,
+    "modulo": "Home",
+    "titulo": "Informática y desarrollo",
+    "referencias": "Cap. 1, 8, 35–38, 40–41",
+    "archivos": [
+      "00_home/00_informatica_y_desarrollo_PC.png",
+      "00_home/00_informatica_y_desarrollo_Tablet.png",
+      "00_home/00_informatica_y_desarrollo_Movil.png"
+    ]
+  },
+  {
+    "vista": 1,
+    "modulo": "Programación mediante IA",
+    "titulo": "Panel de desarrollo IA",
+    "referencias": "DEV-001/005 · GOB-001/003",
+    "archivos": [
+      "01_programacion/01_panel_de_desarrollo_ia_PC.png",
+      "01_programacion/01_panel_de_desarrollo_ia_Tablet.png",
+      "01_programacion/01_panel_de_desarrollo_ia_Movil.png"
+    ]
+  },
+  {
+    "vista": 2,
+    "modulo": "Programación mediante IA",
+    "titulo": "Chat de programación",
+    "referencias": "DEV-001 · DEV-005 · INT-004/005",
+    "archivos": [
+      "01_programacion/02_chat_de_programacion_PC.png",
+      "01_programacion/02_chat_de_programacion_Tablet.png",
+      "01_programacion/02_chat_de_programacion_Movil.png"
+    ]
+  },
+  {
+    "vista": 3,
+    "modulo": "Programación mediante IA",
+    "titulo": "Especificación de cambios",
+    "referencias": "DEV-001 · ENT-001",
+    "archivos": [
+      "01_programacion/03_especificacion_de_cambios_PC.png",
+      "01_programacion/03_especificacion_de_cambios_Tablet.png",
+      "01_programacion/03_especificacion_de_cambios_Movil.png"
+    ]
+  },
+  {
+    "vista": 4,
+    "modulo": "Programación mediante IA",
+    "titulo": "Comparación de propuestas técnicas",
+    "referencias": "GOB-001/003 · DEV-005",
+    "archivos": [
+      "01_programacion/04_comparacion_de_propuestas_tecnicas_PC.png",
+      "01_programacion/04_comparacion_de_propuestas_tecnicas_Tablet.png",
+      "01_programacion/04_comparacion_de_propuestas_tecnicas_Movil.png"
+    ]
+  },
+  {
+    "vista": 5,
+    "modulo": "Programación mediante IA",
+    "titulo": "Revisión y autorización de propuestas",
+    "referencias": "DEV-003/005 · APR-003/004",
+    "archivos": [
+      "01_programacion/05_revision_y_autorizacion_de_propuestas_PC.png",
+      "01_programacion/05_revision_y_autorizacion_de_propuestas_Tablet.png",
+      "01_programacion/05_revision_y_autorizacion_de_propuestas_Movil.png"
+    ]
+  },
+  {
+    "vista": 6,
+    "modulo": "Desarrollo de nuevas funciones",
+    "titulo": "Panel de proyectos",
+    "referencias": "GOB-004/005 · IMP-001/002",
+    "archivos": [
+      "02_funciones/06_panel_de_proyectos_PC.png",
+      "02_funciones/06_panel_de_proyectos_Tablet.png",
+      "02_funciones/06_panel_de_proyectos_Movil.png"
+    ]
+  },
+  {
+    "vista": 7,
+    "modulo": "Desarrollo de nuevas funciones",
+    "titulo": "Inventario de requisitos",
+    "referencias": "ENT-001/002 · IMP-002",
+    "archivos": [
+      "02_funciones/07_inventario_de_requisitos_PC.png",
+      "02_funciones/07_inventario_de_requisitos_Tablet.png",
+      "02_funciones/07_inventario_de_requisitos_Movil.png"
+    ]
+  },
+  {
+    "vista": 8,
+    "modulo": "Desarrollo de nuevas funciones",
+    "titulo": "Ficha de nueva funcionalidad",
+    "referencias": "DEV-001/002 · ENT-001",
+    "archivos": [
+      "02_funciones/08_ficha_de_nueva_funcionalidad_PC.png",
+      "02_funciones/08_ficha_de_nueva_funcionalidad_Tablet.png",
+      "02_funciones/08_ficha_de_nueva_funcionalidad_Movil.png"
+    ]
+  },
+  {
+    "vista": 9,
+    "modulo": "Desarrollo de nuevas funciones",
+    "titulo": "Entorno de desarrollo y dependencias",
+    "referencias": "DEV-002/004 · ARQ-001 · INT-001",
+    "archivos": [
+      "02_funciones/09_entorno_de_desarrollo_y_dependencias_PC.png",
+      "02_funciones/09_entorno_de_desarrollo_y_dependencias_Tablet.png",
+      "02_funciones/09_entorno_de_desarrollo_y_dependencias_Movil.png"
+    ]
+  },
+  {
+    "vista": 10,
+    "modulo": "Desarrollo de nuevas funciones",
+    "titulo": "Seguimiento de implementación",
+    "referencias": "IMP-001/003 · ENT-002",
+    "archivos": [
+      "02_funciones/10_seguimiento_de_implementacion_PC.png",
+      "02_funciones/10_seguimiento_de_implementacion_Tablet.png",
+      "02_funciones/10_seguimiento_de_implementacion_Movil.png"
+    ]
+  },
+  {
+    "vista": 11,
+    "modulo": "Detección y reparación de errores",
+    "titulo": "Panel de incidencias",
+    "referencias": "DEV-001 · 40.6 · NFR-004",
+    "archivos": [
+      "03_errores/11_panel_de_incidencias_PC.png",
+      "03_errores/11_panel_de_incidencias_Tablet.png",
+      "03_errores/11_panel_de_incidencias_Movil.png"
+    ]
+  },
+  {
+    "vista": 12,
+    "modulo": "Detección y reparación de errores",
+    "titulo": "Listado de errores y tareas fallidas",
+    "referencias": "40.2/40.6 · AUT-AUT-004/006",
+    "archivos": [
+      "03_errores/12_listado_de_errores_y_tareas_fallidas_PC.png",
+      "03_errores/12_listado_de_errores_y_tareas_fallidas_Tablet.png",
+      "03_errores/12_listado_de_errores_y_tareas_fallidas_Movil.png"
+    ]
+  },
+  {
+    "vista": 13,
+    "modulo": "Detección y reparación de errores",
+    "titulo": "Ficha de error y evidencias",
+    "referencias": "40.6 · INT-002/003",
+    "archivos": [
+      "03_errores/13_ficha_de_error_y_evidencias_PC.png",
+      "03_errores/13_ficha_de_error_y_evidencias_Tablet.png",
+      "03_errores/13_ficha_de_error_y_evidencias_Movil.png"
+    ]
+  },
+  {
+    "vista": 14,
+    "modulo": "Detección y reparación de errores",
+    "titulo": "Diagnóstico y propuesta de reparación",
+    "referencias": "40.6 · AUT-AUT-006 · INT-003",
+    "archivos": [
+      "03_errores/14_diagnostico_y_propuesta_de_reparacion_PC.png",
+      "03_errores/14_diagnostico_y_propuesta_de_reparacion_Tablet.png",
+      "03_errores/14_diagnostico_y_propuesta_de_reparacion_Movil.png"
+    ]
+  },
+  {
+    "vista": 15,
+    "modulo": "Detección y reparación de errores",
+    "titulo": "Reparación, validación y cierre",
+    "referencias": "DEV-003 · 40.6 · NFR-008",
+    "archivos": [
+      "03_errores/15_reparacion_validacion_y_cierre_PC.png",
+      "03_errores/15_reparacion_validacion_y_cierre_Tablet.png",
+      "03_errores/15_reparacion_validacion_y_cierre_Movil.png"
+    ]
+  },
+  {
+    "vista": 16,
+    "modulo": "Control de versiones",
+    "titulo": "Panel de versiones",
+    "referencias": "DEV-004 · AUT-SIS-007",
+    "archivos": [
+      "04_versiones/16_panel_de_versiones_PC.png",
+      "04_versiones/16_panel_de_versiones_Tablet.png",
+      "04_versiones/16_panel_de_versiones_Movil.png"
+    ]
+  },
+  {
+    "vista": 17,
+    "modulo": "Control de versiones",
+    "titulo": "Historial de versiones",
+    "referencias": "DEV-004 · ENT-002",
+    "archivos": [
+      "04_versiones/17_historial_de_versiones_PC.png",
+      "04_versiones/17_historial_de_versiones_Tablet.png",
+      "04_versiones/17_historial_de_versiones_Movil.png"
+    ]
+  },
+  {
+    "vista": 18,
+    "modulo": "Control de versiones",
+    "titulo": "Comparación de cambios",
+    "referencias": "DEV-004 · IMP-002",
+    "archivos": [
+      "04_versiones/18_comparacion_de_cambios_PC.png",
+      "04_versiones/18_comparacion_de_cambios_Tablet.png",
+      "04_versiones/18_comparacion_de_cambios_Movil.png"
+    ]
+  },
+  {
+    "vista": 19,
+    "modulo": "Control de versiones",
+    "titulo": "Repositorio y dependencias",
+    "referencias": "DEV-004 · NFR-007",
+    "archivos": [
+      "04_versiones/19_repositorio_y_dependencias_PC.png",
+      "04_versiones/19_repositorio_y_dependencias_Tablet.png",
+      "04_versiones/19_repositorio_y_dependencias_Movil.png"
+    ]
+  },
+  {
+    "vista": 20,
+    "modulo": "Control de versiones",
+    "titulo": "Restauración de versiones",
+    "referencias": "DEV-004 · AUT-SIS-008 · BKP-008",
+    "archivos": [
+      "04_versiones/20_restauracion_de_versiones_PC.png",
+      "04_versiones/20_restauracion_de_versiones_Tablet.png",
+      "04_versiones/20_restauracion_de_versiones_Movil.png"
+    ]
+  },
+  {
+    "vista": 21,
+    "modulo": "Despliegue de actualizaciones",
+    "titulo": "Panel de despliegues",
+    "referencias": "DEV-003 · AUT-SIS-008",
+    "archivos": [
+      "05_despliegues/21_panel_de_despliegues_PC.png",
+      "05_despliegues/21_panel_de_despliegues_Tablet.png",
+      "05_despliegues/21_panel_de_despliegues_Movil.png"
+    ]
+  },
+  {
+    "vista": 22,
+    "modulo": "Despliegue de actualizaciones",
+    "titulo": "Entornos de desarrollo y producción",
+    "referencias": "DEV-002 · INT-001 · NFR-008",
+    "archivos": [
+      "05_despliegues/22_entornos_de_desarrollo_y_produccion_PC.png",
+      "05_despliegues/22_entornos_de_desarrollo_y_produccion_Tablet.png",
+      "05_despliegues/22_entornos_de_desarrollo_y_produccion_Movil.png"
+    ]
+  },
+  {
+    "vista": 23,
+    "modulo": "Despliegue de actualizaciones",
+    "titulo": "Configuración de publicación",
+    "referencias": "DEV-003/004 · ARQ-001",
+    "archivos": [
+      "05_despliegues/23_configuracion_de_publicacion_PC.png",
+      "05_despliegues/23_configuracion_de_publicacion_Tablet.png",
+      "05_despliegues/23_configuracion_de_publicacion_Movil.png"
+    ]
+  },
+  {
+    "vista": 24,
+    "modulo": "Despliegue de actualizaciones",
+    "titulo": "Autorización de despliegue",
+    "referencias": "DEV-003 · APR-004 · AUT-SIS-008",
+    "archivos": [
+      "05_despliegues/24_autorizacion_de_despliegue_PC.png",
+      "05_despliegues/24_autorizacion_de_despliegue_Tablet.png",
+      "05_despliegues/24_autorizacion_de_despliegue_Movil.png"
+    ]
+  },
+  {
+    "vista": 25,
+    "modulo": "Despliegue de actualizaciones",
+    "titulo": "Historial, salud y reversión",
+    "referencias": "AUT-SIS-008 · NFR-004",
+    "archivos": [
+      "05_despliegues/25_historial_salud_y_reversion_PC.png",
+      "05_despliegues/25_historial_salud_y_reversion_Tablet.png",
+      "05_despliegues/25_historial_salud_y_reversion_Movil.png"
+    ]
+  },
+  {
+    "vista": 26,
+    "modulo": "Pruebas de funcionamiento",
+    "titulo": "Panel de pruebas",
+    "referencias": "NFR-008 · IMP-003",
+    "archivos": [
+      "06_pruebas/26_panel_de_pruebas_PC.png",
+      "06_pruebas/26_panel_de_pruebas_Tablet.png",
+      "06_pruebas/26_panel_de_pruebas_Movil.png"
+    ]
+  },
+  {
+    "vista": 27,
+    "modulo": "Pruebas de funcionamiento",
+    "titulo": "Catálogo de pruebas",
+    "referencias": "NFR-008 · ENT-004",
+    "archivos": [
+      "06_pruebas/27_catalogo_de_pruebas_PC.png",
+      "06_pruebas/27_catalogo_de_pruebas_Tablet.png",
+      "06_pruebas/27_catalogo_de_pruebas_Movil.png"
+    ]
+  },
+  {
+    "vista": 28,
+    "modulo": "Pruebas de funcionamiento",
+    "titulo": "Resultados y evidencias",
+    "referencias": "GOB-005 · IMP-002/003",
+    "archivos": [
+      "06_pruebas/28_resultados_y_evidencias_PC.png",
+      "06_pruebas/28_resultados_y_evidencias_Tablet.png",
+      "06_pruebas/28_resultados_y_evidencias_Movil.png"
+    ]
+  },
+  {
+    "vista": 29,
+    "modulo": "Pruebas de funcionamiento",
+    "titulo": "Pruebas de regresión multidispositivo",
+    "referencias": "NFR-006/008 · DEV-003",
+    "archivos": [
+      "06_pruebas/29_pruebas_de_regresion_multidispositivo_PC.png",
+      "06_pruebas/29_pruebas_de_regresion_multidispositivo_Tablet.png",
+      "06_pruebas/29_pruebas_de_regresion_multidispositivo_Movil.png"
+    ]
+  },
+  {
+    "vista": 30,
+    "modulo": "Pruebas de funcionamiento",
+    "titulo": "Validación y aceptación de versiones",
+    "referencias": "DEV-003 · GOB-005 · ENT-002/004",
+    "archivos": [
+      "06_pruebas/30_validacion_y_aceptacion_de_versiones_PC.png",
+      "06_pruebas/30_validacion_y_aceptacion_de_versiones_Tablet.png",
+      "06_pruebas/30_validacion_y_aceptacion_de_versiones_Movil.png"
+    ]
+  }
+]

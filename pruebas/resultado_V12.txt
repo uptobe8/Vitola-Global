@@ -1,0 +1,52 @@
+OK 190 vistas heredadas idénticas; 220 rutas; 6064 enlaces internos sin destino inexistente
+OK nuevas 30: 1440x960, JS=False
+OK nuevas 30: 1024x768, JS=False
+OK nuevas 30: 390x844, JS=False
+OK nuevas 30: 1440x960, JS=True
+OK nuevas 30: 1024x768, JS=True
+OK nuevas 30: 390x844, JS=True
+OK 180 pruebas de las nuevas vistas (módulo aislado, marcado y CSS originales)
+OK servidor local, 79 funciones y CSS
+OK administracion: 29 rutas, 1440 px, JS=False
+OK administracion: 29 rutas, 1024 px, JS=False
+OK administracion: 29 rutas, 390 px, JS=False
+OK administracion: 29 rutas, 1440 px, JS=True
+OK administracion: 29 rutas, 1024 px, JS=True
+OK administracion: 29 rutas, 390 px, JS=True
+OK colaboradores: 32 rutas, 1440 px, JS=False
+OK colaboradores: 32 rutas, 1024 px, JS=False
+OK colaboradores: 32 rutas, 390 px, JS=False
+OK colaboradores: 32 rutas, 1440 px, JS=True
+OK colaboradores: 32 rutas, 1024 px, JS=True
+OK colaboradores: 32 rutas, 390 px, JS=True
+OK legal: 30 rutas, 1440 px, JS=False
+OK legal: 30 rutas, 1024 px, JS=False
+OK legal: 30 rutas, 390 px, JS=False
+OK legal: 30 rutas, 1440 px, JS=True
+OK legal: 30 rutas, 1024 px, JS=True
+OK legal: 30 rutas, 390 px, JS=True
+OK finanzas: 34 rutas, 1440 px, JS=False
+OK finanzas: 34 rutas, 1024 px, JS=False
+OK finanzas: 34 rutas, 390 px, JS=False
+OK finanzas: 34 rutas, 1440 px, JS=True
+OK finanzas: 34 rutas, 1024 px, JS=True
+OK finanzas: 34 rutas, 390 px, JS=True
+OK comercial: 36 rutas, 1440 px, JS=False
+OK comercial: 36 rutas, 1024 px, JS=False
+OK comercial: 36 rutas, 390 px, JS=False
+OK comercial: 36 rutas, 1440 px, JS=True
+OK comercial: 36 rutas, 1024 px, JS=True
+OK comercial: 36 rutas, 390 px, JS=True
+OK atencion: 29 rutas, 1440 px, JS=False
+OK atencion: 29 rutas, 1024 px, JS=False
+OK atencion: 29 rutas, 390 px, JS=False
+OK atencion: 29 rutas, 1440 px, JS=True
+OK atencion: 29 rutas, 1024 px, JS=True
+OK atencion: 29 rutas, 390 px, JS=True
+OK marketing: 30 rutas, 1440 px, JS=False
+OK marketing: 30 rutas, 1024 px, JS=False
+OK marketing: 30 rutas, 390 px, JS=False
+OK marketing: 30 rutas, 1440 px, JS=True
+OK marketing: 30 rutas, 1024 px, JS=True
+OK marketing: 30 rutas, 390 px, JS=True
+OK 1320 comprobaciones acumuladas: 220 vistas × 3 resoluciones × 2 modos JS. Módulos aislados con HTML, CSS y scripts originales; pruebas de presencia, contenido, hash y desbordamiento.

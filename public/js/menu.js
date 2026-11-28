@@ -1,0 +1,1 @@
+document.addEventListener('click',function(e){var a=e.target.closest('.drawer-links a');if(a){var d=a.closest('details');if(d)d.open=false;}});

@@ -1,0 +1,176 @@
+{
+  "tablas": {
+    "accesos_demo": 12,
+    "acreditaciones": 50,
+    "actividad": 8,
+    "admin_cita_detalles": 8,
+    "admin_correo_detalles": 259,
+    "admin_documento_versiones": 2172,
+    "admin_notas": 180,
+    "admin_personas": 2200,
+    "admin_revision_identidad": 30,
+    "admin_seguimiento": 120,
+    "ajustes": 4,
+    "alertas": 9,
+    "aprobaciones": 4,
+    "asistencias": 72,
+    "automatizaciones": 163,
+    "campanas": 12,
+    "candidatos": 210,
+    "citas": 8,
+    "clientes": 723,
+    "colaboradores": 50,
+    "conocimiento_juridico": 7,
+    "consentimientos": 2200,
+    "conversaciones": 1100,
+    "copias_seguridad_demo": 3,
+    "correos": 259,
+    "departamentos": 12,
+    "disputas": 11,
+    "divisas": 1,
+    "documentos": 2160,
+    "ejecuciones_demo": 12,
+    "entrevistas": 70,
+    "estudios_legales": 723,
+    "evaluaciones": 28,
+    "expedientes": 723,
+    "experimentos": 12,
+    "facturas": 723,
+    "formaciones": 216,
+    "funciones": 79,
+    "gastos": 72,
+    "hitos": 723,
+    "incidencias_tecnicas": 3,
+    "informes": 3,
+    "informes_legales": 241,
+    "landings": 24,
+    "leads": 2200,
+    "liquidaciones": 190,
+    "llamadas": 1467,
+    "marketing_diario": 144,
+    "mensajes": 1100,
+    "objetivos": 1,
+    "ofertas": 723,
+    "oficinas": 8,
+    "oportunidades": 550,
+    "pagos": 723,
+    "paises": 7,
+    "pedidos": 723,
+    "permisos": 158,
+    "personas": 2200,
+    "productos": 3,
+    "propuestas_puja": 360,
+    "pruebas_tecnicas": 3,
+    "puestos": 14,
+    "pujas": 120,
+    "recomendaciones": 7,
+    "reembolsos": 24,
+    "referidos": 95,
+    "remuneraciones": 72,
+    "requisitos_producto": 9,
+    "roles": 13,
+    "servicios_colaborador": 150,
+    "tareas": 7,
+    "tickets": 361,
+    "trabajadores": 72,
+    "traducciones": 312,
+    "usuarios": 84,
+    "versiones": 4
+  },
+  "registros": 27603,
+  "consultas": {
+    "leads": {
+      "tabla": "leads",
+      "filas": 2200
+    },
+    "clientes": {
+      "tabla": "clientes",
+      "filas": 723
+    },
+    "expedientes": {
+      "tabla": "expedientes",
+      "filas": 723
+    },
+    "documentos": {
+      "tabla": "documentos",
+      "filas": 2160
+    },
+    "citas": {
+      "tabla": "citas",
+      "filas": 8
+    },
+    "correos": {
+      "tabla": "correos",
+      "filas": 259
+    },
+    "seguimiento": {
+      "tabla": "admin_seguimiento",
+      "filas": 120
+    },
+    "duplicados": {
+      "tabla": "admin_revision_identidad",
+      "filas": 30
+    },
+    "notas": {
+      "tabla": "admin_notas",
+      "filas": 180
+    },
+    "pagos": {
+      "tabla": "pagos",
+      "filas": 723
+    },
+    "pedidos": {
+      "tabla": "pedidos",
+      "filas": 723
+    },
+    "hitos": {
+      "tabla": "hitos",
+      "filas": 723
+    },
+    "requisitos": {
+      "tabla": "requisitos_producto",
+      "filas": 9
+    },
+    "tickets": {
+      "tabla": "tickets",
+      "filas": 361
+    },
+    "llamadas": {
+      "tabla": "llamadas",
+      "filas": 1467
+    },
+    "conversaciones": {
+      "tabla": "conversaciones",
+      "filas": 1100
+    },
+    "mensajes": {
+      "tabla": "mensajes",
+      "filas": 1100
+    },
+    "consentimientos": {
+      "tabla": "consentimientos",
+      "filas": 2200
+    },
+    "versiones_documentos": {
+      "tabla": "admin_documento_versiones",
+      "filas": 2172
+    },
+    "reembolsos": {
+      "tabla": "reembolsos",
+      "filas": 24
+    },
+    "facturas": {
+      "tabla": "facturas",
+      "filas": 723
+    },
+    "tareas": {
+      "tabla": "tareas",
+      "filas": 7
+    },
+    "actividad": {
+      "tabla": "actividad",
+      "filas": 8
+    }
+  },
+  "hallazgos": {}
+}

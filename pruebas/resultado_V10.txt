@@ -1,0 +1,18 @@
+OK 116 tablas, 40905 filas, restauración y migración exactas, registros operativos V9 conservados
+OK 1440×900, JS=False: 36 comercial + 34 finanzas + 30 legal + 32 colaboradores + 29 administración
+OK 1024×850, JS=False: 36 comercial + 34 finanzas + 30 legal + 32 colaboradores + 29 administración
+OK 390×844, JS=False: 36 comercial + 34 finanzas + 30 legal + 32 colaboradores + 29 administración
+OK 1440×900, JS=True: 36 comercial + 34 finanzas + 30 legal + 32 colaboradores + 29 administración
+OK 1024×850, JS=True: 36 comercial + 34 finanzas + 30 legal + 32 colaboradores + 29 administración
+OK 390×844, JS=True: 36 comercial + 34 finanzas + 30 legal + 32 colaboradores + 29 administración
+OK 966 comprobaciones
+OK HTTP servidor local y catálogo; navegador probado con HTML independiente
+OK: Excel, 116 hojas de datos + inventario; 40.905 filas de datos coinciden exactamente con SQLite.
+
+ALCANCE Y LIMITACIONES
+- 36 vistas nuevas sobre 125 anteriores; comprobación de visibilidad, título, contenido, navegación, ausencia de desbordamiento horizontal y ausencia de errores JavaScript en Chromium.
+- Resoluciones 1440×900, 1024×850 y 390×844, con JavaScript activado y desactivado; servidor HTTP local probado por separado. Safari en dispositivo físico no probado.
+- 11 tablas añadidas, 5.446 registros nuevos, sin eliminación de registros operativos V9. Único ajuste previo: metadato de versión. Integridad, relaciones, restauración y migración comprobadas.
+- Revisión de diseño mediante capturas de escritorio y móvil; se añadieron pestañas de navegación y desplegables de registros. No identidad píxel a píxel.
+- Las pantallas son de consulta: voz, WhatsApp, grabaciones, automatizaciones, comisiones y experimentos reales no activados. Datos y configuraciones sintéticos. Los permisos, acuses, métricas técnicas y bases de comisión no verificados quedan pendientes.
+- No se han realizado pruebas de producción ni de conectores externos.

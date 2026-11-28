@@ -1,0 +1,39 @@
+V6 — Inventario de vistas de consulta
+
+CRM propio
+  crm: Panel general del CRM
+  leads: Listado de leads
+  lead: Ficha individual del lead
+  seguimiento: Gestión de tareas y seguimiento
+  duplicados: Revisión de contactos duplicados
+Gestión de clientes
+  clientes: Listado general de clientes
+  cliente: Ficha integral del cliente
+  pedidos: Productos contratados y pedidos
+  historial: Historial de comunicaciones
+  informes: Informes de clientes
+Gestión de expedientes
+  expedientes: Listado de expedientes
+  expediente: Ficha integral del expediente
+  hitos: Seguimiento de estados e hitos
+  requisitos: Formularios y requisitos pendientes
+  incidencias: Incidencias y entregas
+Gestión documental
+  documentos: Repositorio documental
+  documento: Ficha y previsualización
+  carga: Subida y validación documental
+  versiones: Historial de versiones
+  vigencia: Control de caducidades
+Agenda y citas
+  agenda: Calendario general
+  cita: Detalle y modificación de cita
+  disponibilidad: Disponibilidad y conflictos
+  recordatorios: Seguimiento y recordatorios
+Correo electrónico
+  correo: Bandeja de entrada
+  hilo: Conversación e historial
+  redactar: Redacción y respuesta
+  salida: Bandeja de salida
+  triaje: Triaje de correos sin asignar
+
+29 rutas verificadas en 3 resoluciones y 2 modos (con y sin JavaScript), 174 comprobaciones. No equivale a 29 operaciones transaccionales. Carga documental, cambios de cita, fusión, envío y acciones IA permanecen desactivados; redacción local no persistida.
