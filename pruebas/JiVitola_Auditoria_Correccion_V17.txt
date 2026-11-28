@@ -1,0 +1,22 @@
+JIVITOLA SUITE V17 — CORRECCIÓN URGENTE DE NAVEGACIÓN
+
+Origen: ZIP V17 adjuntado por el cliente. Incidencia reproducida en Centro de aprobaciones: etiqueta antigua V13 y ausencia de navegación persistente en móvil. Las etiquetas de versión se habían conservado por módulo; el menú lateral se ocultaba en móvil y varias barras inferiores estaban en posición estática. El HTML previo generaba 705.920 elementos en una sola carga.
+
+Corrección: 400 etiquetas visibles de versión actual V17; navegación global fija con Inicio, Departamentos (12), Mi área y Vistas; retorno, historial atrás/adelante, carga de una única pantalla activa, conservación de anclas y navegación dinámica de Administración. Se han añadido Informática y Seguridad a los menús antiguos. Se han corregido los indicadores actuales desactualizados del progreso en Dirección general. Las menciones históricas a versiones anteriores se conservan cuando describen el origen de datos o ejemplos de despliegue. No se han activado servicios externos ni cambiado la base SQLite, el Excel o los activos gráficos. Se requiere JavaScript para el nuevo enrutador.
+
+Pruebas realizadas en Chromium con el HTML íntegro cargado mediante Playwright set_content (la política del navegador de pruebas bloquea URL file/HTTP). No se han probado Safari ni un iPhone físico, ni el GitHub Pages del cliente. El render del servidor local genera las 400 rutas y sus referencias JS. El resultado no certifica servicios de producción.
+
+SQLite y Excel coinciden byte por byte con el ZIP adjunto. PRAGMA integrity_check: ok; 0 infracciones de clave externa; 174 tablas, 51.367 registros.
+
+RESULTADOS
+OK 400 rutas, 12 departamentos, 400 etiquetas V17, 10190 enlaces originales con destino
+Loaded 390
+OK 390x844: 400 rutas, menú persistente, recorrido Dirección, atrás/adelante, 12 accesos Home, CRM dinámico, sin errores JS
+Loaded 1024
+OK 1024x768: 400 rutas, menú persistente, recorrido Dirección, atrás/adelante, 12 accesos Home, CRM dinámico, sin errores JS
+Loaded 1440
+OK 1440x900: 400 rutas, menú persistente, recorrido Dirección, atrás/adelante, 12 accesos Home, CRM dinámico, sin errores JS
+OK 1200/1200 pruebas completas sobre HTML íntegro
+{'direccion': 5, 'administracion': 6, 'comercial': 8, 'marketing': 6, 'atencion': 6, 'colaboradores': 7, 'legal': 6, 'finanzas': 7, 'rrhh': 7, 'oficinas': 6, 'informatica': 6, 'seguridad': 9} 79
+OK 79/79 enlaces de módulos desde sus Homes y retorno al área en móvil
+OK acceso al último módulo y última vista desde menú global

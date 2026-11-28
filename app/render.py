@@ -14,6 +14,7 @@ from .rrhh import pantallas_rrhh
 from .oficinas import pantallas_oficinas
 from .informatica import pantallas_informatica,home_informatica
 from .seguridad import pantallas_seguridad,home_seguridad
+from .navegacion import preparar_navegacion
 SLUGS=['direccion','administracion','comercial','marketing','atencion','colaboradores','legal','finanzas','rrhh','oficinas','inicio']
 def renderizar(conn=None,offline=False):
     if conn is None:
@@ -27,7 +28,9 @@ def renderizar(conn=None,offline=False):
     pages=''.join(re.sub(r'\{\{([^{}]+)\}\}',replace,(ROOT/'templates'/f'{s}.html').read_text()) for s in SLUGS)
     pages=home_seguridad(conn)+pantallas_seguridad(conn)+home_informatica(conn)+pantallas_informatica(conn)+pantallas_oficinas(conn)+pantallas_rrhh(conn)+pantallas_direccion(conn)+pantallas_marketing(conn)+pantallas_atencion(conn)+pantallas_comercial(conn)+pantallas_finanzas(conn)+pantallas_legal(conn)+pantallas_colaboradores(conn)+pantallas(conn)+pages
     out=(ROOT/'templates/layout.html').read_text().replace('{{PAGES}}',pages)
+    out=preparar_navegacion(out)
     if offline:
+        out=out.replace('<link rel="stylesheet" href="/css/navegacion.css">','<style>'+(ROOT/'public/css/navegacion.css').read_text()+'</style>')
         out=out.replace('<link rel="stylesheet" href="/css/seguridad.css">','<style>'+(ROOT/'public/css/seguridad.css').read_text()+'</style>')
         out=out.replace('<link rel="stylesheet" href="/css/informatica.css">','<style>'+(ROOT/'public/css/informatica.css').read_text()+'</style>')
         out=out.replace('<link rel="stylesheet" href="/css/oficinas.css">','<style>'+(ROOT/'public/css/oficinas.css').read_text()+'</style>')

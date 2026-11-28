@@ -7,3 +7,6 @@ Abrir JiVitola_Suite_V17.html directamente en un navegador, sin instalación. Pa
 SQLite, Excel acumulativo, esquema.sql, datos_demo.sql y migracion_V17.sql (aplicar exclusivamente sobre copia V16). Las pruebas y despliegues técnicos de muestra son planes, no ejecuciones. Sin repositorios, IA, nube, autenticación productiva ni operaciones externas conectados. No introducir datos reales. Auditoría en pruebas/.
 
 Nivel 3 completo en modo demostración de consulta. Las operaciones e integraciones productivas requieren una fase posterior.
+
+CORRECCIÓN DE NAVEGACIÓN V17
+Para GitHub Pages, sustituir el index.html publicado por el index.html de esta entrega (HTML autónomo, no requiere servidor ni recursos adicionales). Si la web enlaza directamente a JiVitola_Suite_V17.html, sustituir también ese archivo. Mantener JavaScript habilitado; recargar la página. No se ha publicado automáticamente en GitHub. Las versiones anteriores en referencias históricas se mantienen. Consultar pruebas/JiVitola_Auditoria_Correccion_V17.txt.
