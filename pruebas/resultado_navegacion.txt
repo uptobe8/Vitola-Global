@@ -1,4 +1,0 @@
-OK: 1672 × 940, 10 entradas y 10 retornos, sin errores ni desbordamiento horizontal.
-OK: 1024 × 768, 10 entradas y 10 retornos, sin errores ni desbordamiento horizontal.
-OK: 390 × 844, 10 entradas y 10 retornos, sin errores ni desbordamiento horizontal.
-OK: API catálogo y resumen (GET).
