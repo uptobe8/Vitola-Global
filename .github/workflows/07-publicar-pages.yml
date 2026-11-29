@@ -1,0 +1,45 @@
+name: 7 - Publicar GitHub Pages
+on:
+  workflow_dispatch:
+    inputs:
+      site_path:
+        description: Carpeta que contiene el index.html publicado
+        required: true
+        default: JiVitola_Suite_V20/web
+        type: string
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Validar carpeta de publicación
+        env:
+          SITE_PATH: ${{ inputs.site_path }}
+        run: |
+          python3 - <<'PY'
+          import os
+          from pathlib import Path
+          root=Path.cwd().resolve(); p=Path(os.environ['SITE_PATH'])
+          if p.is_absolute() or '..' in p.parts or not p.parts: raise SystemExit('Ruta no permitida')
+          site=(root/p).resolve()
+          if root not in site.parents or not (site/'index.html').is_file(): raise SystemExit('Carpeta inválida o falta index.html')
+          print(f'Publicando contenido de: {p}')
+          PY
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ inputs.site_path }}
+      - id: deployment
+        uses: actions/deploy-pages@v4

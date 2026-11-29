@@ -1,0 +1,55 @@
+name: 4 - Mover archivos o carpetas
+on:
+  workflow_dispatch:
+    inputs:
+      source:
+        description: Ruta de origen relativa a la raíz del repositorio
+        required: true
+        type: string
+      destination:
+        description: Ruta de destino; debe no existir
+        required: true
+        type: string
+      commit_message:
+        description: Mensaje del commit
+        required: true
+        default: Mover archivos solicitados
+        type: string
+permissions:
+  contents: write
+jobs:
+  move:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Validar y mover sin sobrescribir
+        env:
+          SOURCE: ${{ inputs.source }}
+          DESTINATION: ${{ inputs.destination }}
+          COMMIT_MESSAGE: ${{ inputs.commit_message }}
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import os, shutil
+          from pathlib import Path
+          root=Path.cwd().resolve()
+          def safe(value):
+              p=Path(value)
+              if p.is_absolute() or '..' in p.parts or not p.parts or '.git' in p.parts: raise SystemExit(f'Ruta no permitida: {value}')
+              full=(root/p).resolve()
+              if root not in full.parents: raise SystemExit(f'Ruta fuera del repositorio: {value}')
+              return full
+          src=safe(os.environ['SOURCE']); dst=safe(os.environ['DESTINATION'])
+          if not src.exists(): raise SystemExit(f'No existe el origen: {src.relative_to(root)}')
+          if dst.exists(): raise SystemExit(f'El destino ya existe; no se sobrescribe: {dst.relative_to(root)}')
+          dst.parent.mkdir(parents=True,exist_ok=True)
+          shutil.move(str(src),str(dst))
+          print(f'Movido {src.relative_to(root)} -> {dst.relative_to(root)}')
+          PY
+          git add -A
+          git diff --cached --check
+          git diff --cached --stat
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "$COMMIT_MESSAGE"
+          git push origin HEAD:main

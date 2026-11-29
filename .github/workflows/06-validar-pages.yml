@@ -1,0 +1,54 @@
+name: 6 - Validar sitio antes de publicar
+on:
+  workflow_dispatch:
+    inputs:
+      site_path:
+        description: Carpeta del sitio dentro del repositorio
+        required: true
+        default: JiVitola_Suite_V20/web
+        type: string
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Comprobar index y recursos locales
+        env:
+          SITE_PATH: ${{ inputs.site_path }}
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import os
+          from html.parser import HTMLParser
+          from pathlib import Path
+          root=Path.cwd().resolve(); rel=Path(os.environ['SITE_PATH'])
+          if rel.is_absolute() or '..' in rel.parts or not rel.parts: raise SystemExit('Ruta de sitio no permitida')
+          site=(root/rel).resolve()
+          if root not in site.parents: raise SystemExit('Ruta fuera del repositorio')
+          index=site/'index.html'
+          if not index.is_file(): raise SystemExit(f'ERROR: falta {rel}/index.html')
+          class Refs(HTMLParser):
+              def __init__(self): super().__init__(); self.refs=[]
+              def handle_starttag(self,tag,attrs):
+                  for k,v in attrs:
+                      if k in ('src','href') and v: self.refs.append(v)
+          parser=Refs(); parser.feed(index.read_text(encoding='utf-8',errors='replace'))
+          missing=[]
+          for ref in parser.refs:
+              if ref.startswith(('#','data:','http://','https://','mailto:','javascript:')): continue
+              path=ref.split('?',1)[0].split('#',1)[0]
+              if not path: continue
+              target=(site/path.lstrip('/') if path.startswith('/') else index.parent/path).resolve()
+              if site not in target.parents and target!=site: missing.append(ref); continue
+              if not target.exists(): missing.append(ref)
+          print(f'Sitio: {rel}\nindex.html: OK\nReferencias encontradas en index: {len(parser.refs)}')
+          if missing:
+              print('Referencias locales no encontradas:')
+              for item in missing: print(' - '+item)
+              raise SystemExit(1)
+          print('Validación básica: OK')
+          PY

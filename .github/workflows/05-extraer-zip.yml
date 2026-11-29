@@ -1,0 +1,68 @@
+name: 5 - Extraer ZIP sin sobrescribir
+on:
+  workflow_dispatch:
+    inputs:
+      zip_path:
+        description: Ruta del ZIP dentro del repositorio
+        required: true
+        type: string
+      destination:
+        description: Carpeta nueva de destino; debe no existir
+        required: true
+        type: string
+      commit_message:
+        description: Mensaje del commit
+        required: true
+        default: Extraer contenido ZIP
+        type: string
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Validar ZIP y extraer en carpeta nueva
+        env:
+          ZIP_PATH: ${{ inputs.zip_path }}
+          DESTINATION: ${{ inputs.destination }}
+          COMMIT_MESSAGE: ${{ inputs.commit_message }}
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import os, shutil, stat, tempfile, zipfile
+          from pathlib import Path, PurePosixPath
+          root=Path.cwd().resolve()
+          def safe(value):
+              p=Path(value)
+              if p.is_absolute() or '..' in p.parts or not p.parts or '.git' in p.parts: raise SystemExit(f'Ruta no permitida: {value}')
+              full=(root/p).resolve()
+              if root not in full.parents: raise SystemExit(f'Ruta fuera del repositorio: {value}')
+              return full
+          archive=safe(os.environ['ZIP_PATH']); dest=safe(os.environ['DESTINATION'])
+          if not archive.is_file() or archive.suffix.lower()!='.zip': raise SystemExit('No se encontró un ZIP válido')
+          if dest.exists(): raise SystemExit('La carpeta de destino ya existe; no se sobrescribe')
+          with tempfile.TemporaryDirectory() as td:
+              temp=Path(td).resolve()
+              with zipfile.ZipFile(archive) as z:
+                  infos=z.infolist()
+                  if not infos: raise SystemExit('ZIP vacío')
+                  for info in infos:
+                      name=PurePosixPath(info.filename)
+                      mode=(info.external_attr >> 16) & 0xFFFF
+                      if name.is_absolute() or '..' in name.parts or not name.parts: raise SystemExit(f'Ruta insegura dentro del ZIP: {info.filename}')
+                      if stat.S_ISLNK(mode): raise SystemExit(f'Enlace simbólico no permitido en ZIP: {info.filename}')
+                      target=(temp/Path(*name.parts)).resolve()
+                      if temp not in target.parents and target != temp: raise SystemExit(f'Ruta fuera del destino: {info.filename}')
+                  z.extractall(temp)
+              dest.parent.mkdir(parents=True,exist_ok=True)
+              shutil.copytree(temp,dest)
+          print(f'Extraído en {dest.relative_to(root)}; el ZIP original se conserva.')
+          PY
+          git add -A
+          git diff --cached --check
+          git diff --cached --stat
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "$COMMIT_MESSAGE"
+          git push origin HEAD:main

@@ -1,0 +1,60 @@
+name: 2 - Editar un archivo
+on:
+  workflow_dispatch:
+    inputs:
+      path:
+        description: Ruta del archivo existente
+        required: true
+        type: string
+      search:
+        description: Texto exacto que debe sustituirse (debe aparecer una sola vez)
+        required: true
+        type: string
+      replacement:
+        description: Texto nuevo
+        required: true
+        type: string
+      commit_message:
+        description: Mensaje del commit
+        required: true
+        default: Actualizar archivo solicitado
+        type: string
+permissions:
+  contents: write
+jobs:
+  edit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: true
+      - name: Aplicar solo el cambio solicitado
+        env:
+          FILE_PATH: ${{ inputs.path }}
+          SEARCH_TEXT: ${{ inputs.search }}
+          REPLACEMENT: ${{ inputs.replacement }}
+          COMMIT_MESSAGE: ${{ inputs.commit_message }}
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import os
+          from pathlib import Path
+          raw = os.environ['FILE_PATH']
+          p = Path(raw)
+          if p.is_absolute() or '..' in p.parts or not p.parts or '.git' in p.parts:
+              raise SystemExit('Ruta no permitida')
+          if not p.is_file():
+              raise SystemExit(f'No existe el archivo: {raw}')
+          data = p.read_text(encoding='utf-8')
+          old = os.environ['SEARCH_TEXT']
+          count = data.count(old)
+          if count != 1:
+              raise SystemExit(f'No se modificó nada: el texto debe aparecer exactamente una vez; aparece {count}')
+          p.write_text(data.replace(old, os.environ['REPLACEMENT'], 1), encoding='utf-8')
+          PY
+          git diff --check
+          git diff -- "$FILE_PATH"
+          git add -- "$FILE_PATH"
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "$COMMIT_MESSAGE"
+          git push origin HEAD:main

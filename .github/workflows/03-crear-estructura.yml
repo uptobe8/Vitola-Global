@@ -1,0 +1,54 @@
+name: 3 - Crear estructura de archivos
+on:
+  workflow_dispatch:
+    inputs:
+      files_json:
+        description: JSON de una lista de objetos con path y content
+        required: true
+        type: string
+      commit_message:
+        description: Mensaje del commit
+        required: true
+        default: Crear archivos solicitados
+        type: string
+permissions:
+  contents: write
+jobs:
+  create:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Crear solo archivos nuevos
+        env:
+          FILES_JSON: ${{ inputs.files_json }}
+          COMMIT_MESSAGE: ${{ inputs.commit_message }}
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json, os
+          from pathlib import Path
+          root=Path.cwd().resolve()
+          entries=json.loads(os.environ['FILES_JSON'])
+          if not isinstance(entries,list) or not entries: raise SystemExit('Indica una lista JSON no vacía')
+          seen=set()
+          for item in entries:
+              if not isinstance(item,dict) or set(item) < {'path','content'}: raise SystemExit('Cada elemento necesita path y content')
+              rel=Path(item['path'])
+              if rel.is_absolute() or '..' in rel.parts or not rel.parts or '.git' in rel.parts: raise SystemExit(f'Ruta no permitida: {rel}')
+              target=(root/rel).resolve()
+              if root not in target.parents: raise SystemExit(f'Ruta fuera del repositorio: {rel}')
+              if str(rel) in seen: raise SystemExit(f'Ruta repetida: {rel}')
+              seen.add(str(rel))
+              if target.exists(): raise SystemExit(f'No se sobrescribe contenido existente: {rel}')
+          for item in entries:
+              target=root/Path(item['path'])
+              target.parent.mkdir(parents=True,exist_ok=True)
+              target.write_text(item['content'],encoding='utf-8')
+          PY
+          git add -A
+          git diff --cached --check
+          git diff --cached --stat
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "$COMMIT_MESSAGE"
+          git push origin HEAD:main

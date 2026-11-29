@@ -1,0 +1,22 @@
+name: 8 - Crear copia de seguridad de main
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Crear rama de respaldo fechada
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git init repo
+          cd repo
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git fetch --no-tags origin main
+          git checkout -B main FETCH_HEAD
+          branch="backup/main-$(date -u +%Y%m%d-%H%M%S)"
+          git push origin HEAD:"refs/heads/$branch"
+          echo "Rama de respaldo creada: https://github.com/${GITHUB_REPOSITORY}/tree/$branch" >> "$GITHUB_STEP_SUMMARY"
