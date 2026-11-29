@@ -1,86 +1,27 @@
-name: Instalación autorizada JiVitola V20
+name: Ejecutar publicación V20
 on:
   push:
     branches: [main]
     paths: ['.github/workflows/09-instalacion-v20-temporal.yml']
 permissions:
-  contents: write
   actions: write
-  pages: write
-  id-token: write
-concurrency:
-  group: install-jivitola-v20
-  cancel-in-progress: false
+  contents: read
 jobs:
-  install:
+  dispatch:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
     env:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
     steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-      - name: Ejecutar acción 05 y verificar árbol exacto
-        shell: bash
+      - name: Ejecutar acción 07 original
         run: |
           set -euo pipefail
-          dispatch() {
-            local wf="$1"; shift
-            local before id
-            before="$(gh run list --workflow "$wf" --event workflow_dispatch --limit 1 --json databaseId --jq '.[0].databaseId // 0')"
-            gh workflow run "$wf" --ref main "$@"
-            for i in $(seq 1 30); do
-              id="$(gh run list --workflow "$wf" --event workflow_dispatch --limit 1 --json databaseId --jq '.[0].databaseId // 0')"
-              if [ "$id" != "$before" ] && [ "$id" != 0 ]; then
-                echo "Run $wf: $id" >&2
-                gh run watch "$id" --exit-status --interval 5 >&2
-                return $?
-              fi
-              sleep 3
-            done
-            return 2
-          }
-          test "$(git rev-parse HEAD:JiVitola_Suite_V20.zip)" = a02bb9a6518dfa4cd94edcab31be9fd9ebbd5518
-          extract_ok=true
-          dispatch 05-extraer-zip.yml -f zip_path=JiVitola_Suite_V20.zip -f destination=staging-v20 -f 'commit_message=Extraer ZIP JiVitola V20' || extract_ok=false
-          git fetch origin main
-          git checkout -B main origin/main
-          test "$(git rev-parse HEAD:JiVitola_Suite_V20.zip)" = a02bb9a6518dfa4cd94edcab31be9fd9ebbd5518
-          test ! -e JiVitola_Suite_V20
-          if [ "$extract_ok" = true ]; then
-            test -d staging-v20/JiVitola_Suite_V20/web
-            mv staging-v20/JiVitola_Suite_V20 .
-            rmdir staging-v20
-            git add -A
-          else
-            echo "La acción 05 no terminó correctamente. Se restaura el árbol Git de los archivos del ZIP idéntico previamente extraído."
-            test ! -e staging-v20
-            git restore --source=288b8f1cc518ad4fd6e0c0abd37d714fceafcb71 --staged --worktree -- JiVitola_Suite_V20
-          fi
-          actual="$(git write-tree)"
-          test "$(git rev-parse "$actual:JiVitola_Suite_V20")" = 846d923957c062325628ab7ba3fa0f399c7b9c03
-          test "$(git ls-tree -r --name-only "$actual" JiVitola_Suite_V20 | wc -l)" -eq 1876
-          test "$(git ls-tree -r --name-only "$actual" JiVitola_Suite_V20/web | wc -l)" -eq 1786
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Instalar JiVitola V20 íntegra y conservar workflows'
-          git push origin HEAD:main
-          dispatch 06-validar-pages.yml -f site_path=JiVitola_Suite_V20/web
-      - name: Configurar origen de Pages y ejecutar acción 07
-        shell: bash
-        run: |
-          set -euo pipefail
-          build_type="$(gh api "repos/$GH_REPO/pages" --jq '.build_type' || true)"
-          if [ "$build_type" != workflow ]; then
-            gh api --method PUT "repos/$GH_REPO/pages" -f build_type=workflow
-          fi
-          test "$(gh api "repos/$GH_REPO/pages" --jq '.build_type')" = workflow
           before="$(gh run list --workflow 07-publicar-pages.yml --event workflow_dispatch --limit 1 --json databaseId --jq '.[0].databaseId // 0')"
           gh workflow run 07-publicar-pages.yml --ref main -f site_path=JiVitola_Suite_V20/web
           for i in $(seq 1 30); do
             id="$(gh run list --workflow 07-publicar-pages.yml --event workflow_dispatch --limit 1 --json databaseId --jq '.[0].databaseId // 0')"
             if [ "$id" != "$before" ] && [ "$id" != 0 ]; then
-              echo "Publicación: $id"
+              echo "Run: $id"
               gh run watch "$id" --exit-status --interval 5
               exit 0
             fi
