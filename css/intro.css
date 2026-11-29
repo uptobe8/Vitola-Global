@@ -6,3 +6,5 @@
 #jiv-intro-overlay>button:focus-visible{outline:2px solid #c6f32c;outline-offset:4px}
 html.jiv-intro-active,html.jiv-intro-active body{overflow:hidden!important;overscroll-behavior:none}
 @media(prefers-reduced-motion:reduce){#jiv-intro-overlay{transition:none}}
+
+.jiv-intro-static{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:min(65vw,420px);height:auto}
