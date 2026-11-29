@@ -1,14 +1,13 @@
 (()=>{'use strict';
 const overlay=document.getElementById('jiv-intro-overlay');
 if(!overlay)return;
-const key='jivitola-v19-intro-seen',motion=matchMedia('(prefers-reduced-motion: reduce)');
-let seen=false;try{seen=sessionStorage.getItem(key)==='1'}catch{}
-if(seen||motion.matches){overlay.remove();return;}
+const motion=matchMedia('(prefers-reduced-motion: reduce)');
+if(motion.matches){overlay.remove();return;}
 const backup=overlay.querySelector('button'),frame=document.createElement('iframe');
 frame.title='Bienvenida cinematográfica Vitola Global';frame.setAttribute('allow','autoplay');
 const blocked=[document.getElementById('jiv-view'),document.getElementById('jiv-navigation')].filter(Boolean);
 const previous=blocked.map(el=>el.inert);let done=false,source,watchdog;
-function dismiss(){if(done)return;done=true;clearTimeout(watchdog);window.removeEventListener('message',receive);window.removeEventListener('keydown',escape);if(motion.removeEventListener)motion.removeEventListener('change',reduce);if(source)source.remove();delete window.JiVitolaIntroSource;try{sessionStorage.setItem(key,'1')}catch{};overlay.classList.add('jiv-intro-leaving');
+function dismiss(){if(done)return;done=true;clearTimeout(watchdog);window.removeEventListener('message',receive);window.removeEventListener('keydown',escape);if(motion.removeEventListener)motion.removeEventListener('change',reduce);if(source)source.remove();delete window.JiVitolaIntroSource;overlay.classList.add('jiv-intro-leaving');
 const release=()=>{overlay.remove();document.documentElement.classList.remove('jiv-intro-active');blocked.forEach((el,i)=>{el.inert=previous[i]});};
 if(motion.matches)release();else setTimeout(release,350);
 }
