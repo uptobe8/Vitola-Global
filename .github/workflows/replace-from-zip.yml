@@ -1,0 +1,85 @@
+name: Replace main with JiVitola Suite V20 ZIP
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - .github/workflows/replace-from-zip.yml
+
+permissions:
+  contents: write
+
+jobs:
+  replace:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out full history
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Extract the approved archive and replace repository files
+        env:
+          ZIP_COMMIT: 889ab7ff855dee933b91efcaabab7032005986b5
+          ZIP_PATH: JiVitola_Suite_V20 3.zip
+        run: |
+          set -euo pipefail
+          archive="${RUNNER_TEMP}/JiVitola_Suite_V20.zip"
+          extracted="${RUNNER_TEMP}/vitola-extracted"
+          mkdir -p "$extracted"
+          git show "${ZIP_COMMIT}:${ZIP_PATH}" > "$archive"
+
+          python3 - "$archive" "$extracted" <<'PY'
+          import pathlib
+          import sys
+          import zipfile
+
+          archive = pathlib.Path(sys.argv[1])
+          destination = pathlib.Path(sys.argv[2]).resolve()
+          with zipfile.ZipFile(archive) as zf:
+              members = zf.infolist()
+              if not members:
+                  raise SystemExit("The ZIP archive is empty")
+              for member in members:
+                  name = pathlib.PurePosixPath(member.filename)
+                  if name.is_absolute() or ".." in name.parts:
+                      raise SystemExit(f"Unsafe path in ZIP: {member.filename}")
+              zf.extractall(destination)
+          if not any(destination.iterdir()):
+              raise SystemExit("The extracted archive is empty")
+          PY
+
+          python3 - "$extracted" "$GITHUB_WORKSPACE" <<'PY'
+          import pathlib
+          import shutil
+          import sys
+
+          source = pathlib.Path(sys.argv[1])
+          workspace = pathlib.Path(sys.argv[2])
+          for item in workspace.iterdir():
+              if item.name == ".git":
+                  continue
+              if item.is_dir() and not item.is_symlink():
+                  shutil.rmtree(item)
+              else:
+                  item.unlink()
+          for item in source.iterdir():
+              target = workspace / item.name
+              if item.is_dir() and not item.is_symlink():
+                  shutil.copytree(item, target, symlinks=True)
+              elif item.is_symlink():
+                  target.symlink_to(item.readlink())
+              else:
+                  shutil.copy2(item, target)
+          PY
+
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Replace app with JiVitola Suite V20"
+          git push origin HEAD:main
